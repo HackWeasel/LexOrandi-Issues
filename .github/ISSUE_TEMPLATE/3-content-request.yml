@@ -1,0 +1,39 @@
+name: Content Request (Corpus)
+description: Ask for a book, edition, service or text to be added to Stemmatica.
+title: "[Content request] "
+labels: ["corpus", "content request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Stemmatica can only include texts that are in the public domain or openly licensed, so details of the
+        source help a great deal.
+  - type: input
+    id: work
+    attributes:
+      label: What you'd like added
+      description: The book, edition, service or text.
+      placeholder: e.g. Scottish Book of Common Prayer 1929, Order for Compline
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: How it relates to the books already in Stemmatica, or why readers would want it.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where the text can be found
+      description: Links to scans or transcriptions, library catalogue entries, or a published edition.
+  - type: dropdown
+    id: rights
+    attributes:
+      label: Copyright status, if you know it
+      options:
+        - Public domain
+        - Openly licensed
+        - Still in copyright
+        - Not sure

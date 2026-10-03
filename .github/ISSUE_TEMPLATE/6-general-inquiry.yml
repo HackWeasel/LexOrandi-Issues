@@ -1,0 +1,16 @@
+name: General Inquiry
+description: Anything else about Stemmatica that isn't a bug, feature, or content report.
+title: "[Inquiry] "
+labels: ["inquiry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for anything the other forms don't cover, such as questions about the project, donations,
+        or permissions. This repository is public: please don't include personal information.
+  - type: textarea
+    id: message
+    attributes:
+      label: Your message
+    validations:
+      required: true
