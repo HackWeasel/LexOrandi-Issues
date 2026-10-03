@@ -1,0 +1,32 @@
+name: Content Question (Corpus)
+description: Ask about a text, its history or how Stemmatica traces where it came from.
+title: "[Question] "
+labels: ["corpus", "question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questions about the liturgical texts and their history are welcome. If you think something on the site is
+        wrong, **Content Inaccuracy (Corpus)** is the better form.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Related page
+      description: The page your question is about, if any.
+      placeholder: https://…
+  - type: input
+    id: location
+    attributes:
+      label: Book and passage
+      placeholder: e.g. US 1979, Holy Eucharist Rite I, Prayer of Humble Access
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else
+      description: What you've already looked at, or why you're asking.

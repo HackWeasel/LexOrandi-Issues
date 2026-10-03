@@ -1,0 +1,35 @@
+name: Feature Request (App)
+description: Suggest a new feature or an improvement to the Stemmatica site.
+title: "[Feature] "
+labels: ["app", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas for the site itself are welcome here. To ask for a book, service or text to be added, please use
+        **Content Request (Corpus)** instead.
+  - type: textarea
+    id: need
+    attributes:
+      label: What you are trying to do
+      description: The task or question that the site doesn't help with yet.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your suggestion
+      description: How you imagine it working.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Related page
+      description: The page this would change, if any.
+      placeholder: https://…
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything else
+      description: Workarounds you use now, similar features elsewhere, sketches or screenshots.

@@ -1,0 +1,57 @@
+name: Content Inaccuracy (Corpus)
+description: Report a mistake in a text, rubric, date, citation or derivation shown on Stemmatica.
+title: "[Inaccuracy] "
+labels: ["corpus", "inaccuracy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the texts accurate. The more exactly you can point to the passage and to the
+        source that shows the correct reading, the faster it can be checked.
+  - type: input
+    id: url
+    attributes:
+      label: Page
+      description: The address of the page that shows the mistake.
+      placeholder: https://…
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Book and passage
+      description: Which book and which part of it.
+      placeholder: e.g. US 1928, Morning Prayer, the second Collect
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of mistake
+      options:
+        - Wording of the text (typo, missing or extra words)
+        - Rubric or heading
+        - Derivation (where a text is said to come from)
+        - Date, edition or other book details
+        - Citation or bibliography
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: What Stemmatica shows
+      description: Copy the passage as it appears on the site.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should be
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source
+      description: Where the correct reading can be checked, such as a page of a printed edition or a link to a scan.
