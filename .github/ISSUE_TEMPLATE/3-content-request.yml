@@ -1,12 +1,12 @@
 name: Content Request (Corpus)
-description: Ask for a book, edition, service or text to be added to Stemmatica.
+description: Ask for a book, edition, service or text to be added to Lex Orandi.
 title: "[Content request] "
 labels: ["corpus", "content request"]
 body:
   - type: markdown
     attributes:
       value: |
-        Stemmatica can only include texts that are in the public domain or openly licensed, so details of the
+        Lex Orandi can only include texts that are in the public domain or openly licensed, so details of the
         source help a great deal.
   - type: input
     id: work
@@ -20,7 +20,7 @@ body:
     id: why
     attributes:
       label: Why it matters
-      description: How it relates to the books already in Stemmatica, or why readers would want it.
+      description: How it relates to the books already in Lex Orandi, or why readers would want it.
     validations:
       required: true
   - type: textarea

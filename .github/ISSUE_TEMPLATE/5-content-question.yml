@@ -1,5 +1,5 @@
 name: Content Question (Corpus)
-description: Ask about a text, its history or how Stemmatica traces where it came from.
+description: Ask about a text, its history or how Lex Orandi traces where it came from.
 title: "[Question] "
 labels: ["corpus", "question"]
 body:

@@ -1,12 +1,12 @@
 name: Bug Report (App)
-description: Something on the Stemmatica site is broken, wrong or hard to use.
+description: Something on the Lex Orandi site is broken, wrong or hard to use.
 title: "[Bug] "
 labels: ["app", "bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting a problem with the Stemmatica site. If the problem is with the *text* of a liturgy
+        Thanks for reporting a problem with the Lex Orandi site. If the problem is with the *text* of a liturgy
         (a typo, a wrong rubric, a mistaken derivation), please use **Content Inaccuracy (Corpus)** instead.
 
         This repository is public: please don't include personal information.

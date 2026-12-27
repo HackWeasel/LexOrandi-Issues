@@ -1,5 +1,5 @@
 name: Content Inaccuracy (Corpus)
-description: Report a mistake in a text, rubric, date, citation or derivation shown on Stemmatica.
+description: Report a mistake in a text, rubric, date, citation or derivation shown on Lex Orandi.
 title: "[Inaccuracy] "
 labels: ["corpus", "inaccuracy"]
 body:
@@ -40,7 +40,7 @@ body:
   - type: textarea
     id: shown
     attributes:
-      label: What Stemmatica shows
+      label: What Lex Orandi shows
       description: Copy the passage as it appears on the site.
     validations:
       required: true

@@ -1,11 +1,11 @@
-# Stemmatica Issues
+# Lex Orandi Issues
 
 This repository is where readers report problems with, and make requests about,
-Stemmatica. It holds no code or texts: it exists only for issues.
+Lex Orandi. It holds no code or texts: it exists only for issues.
 
 ## Opening an issue
 
-[Open a new issue](https://github.com/HackWeasel/Stemmatica-Issues/issues/new/choose) and pick the form that fits:
+[Open a new issue](https://github.com/HackWeasel/LexOrandi-Issues/issues/new/choose) and pick the form that fits:
 
 | Form | Use it for |
 | --- | --- |
@@ -16,7 +16,7 @@ Stemmatica. It holds no code or texts: it exists only for issues.
 | **Content Question (Corpus)** | A question about a text, its history or where it came from. |
 | **General Inquiry** | Anything else. |
 
-Before opening one, please search the [existing issues](https://github.com/HackWeasel/Stemmatica-Issues/issues?q=is%3Aissue)
+Before opening one, please search the [existing issues](https://github.com/HackWeasel/LexOrandi-Issues/issues?q=is%3Aissue)
 in case it has already been raised.
 
 Issues here are public, so please don't include personal information.
